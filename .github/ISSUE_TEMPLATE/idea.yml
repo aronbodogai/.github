@@ -1,0 +1,9 @@
+name: Idea
+description: Something you'd like it to do
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like to be able to do, and why?
+    validations:
+      required: true
